@@ -1,5 +1,6 @@
 # Klarna Mobile SDK for iOS
-[![Cocoapods][cocoapods-image]][cocoapods-url]
+[![Release][release-image]][release-url]
+[![Swift Package Manager][spm-image]][spm-url]
 ![Platform][platform-image]
 [![License][license-image]][license-url]
 [![Developed at Klarna][klarna-image]][klarna-url]
@@ -58,8 +59,10 @@ This project is licensed under
 [Apache License, Version 2.0](https://github.com/klarna/klarna-mobile-sdk-ios/blob/master/LICENSE).
 
 <!-- Markdown images & links -->
-[cocoapods-image]: https://img.shields.io/cocoapods/v/KlarnaMobileSDK.svg?style=flat-square
-[cocoapods-url]: https://docs.klarna.com/mobile-sdk/ios/get-started/#adding-the-sdk-cocoapods
+[release-image]: https://img.shields.io/github/v/release/klarna/klarna-mobile-sdk-ios?style=flat-square
+[release-url]: https://docs.klarna.com/acquirer/klarna/mobile-payments/prerequisites/introduction-mobile-integrations/
+[spm-image]: https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen?style=flat-square
+[spm-url]: https://docs.klarna.com/acquirer/klarna/mobile-payments/prerequisites/introduction-mobile-integrations/
 [platform-image]: https://img.shields.io/badge/platform-iOS-lightgrey?style=flat-square
 [license-image]: https://img.shields.io/github/license/klarna/klarna-mobile-sdk-ios?style=flat-square
 [license-url]: https://github.com/klarna/klarna-mobile-sdk-ios/blob/master/LICENSE

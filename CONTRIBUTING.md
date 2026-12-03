@@ -1,7 +1,7 @@
 # Contributing
 
 ## Contributing to Code
-Before contributing, please read through the [Klarna Mobile SDK documentation](https://docs.klarna.com/mobile-sdk/).
+Before contributing, please read through the [Klarna Mobile SDK documentation](https://docs.klarna.com/acquirer/klarna/mobile-payments/prerequisites/introduction-mobile-integrations/).
 
 ### Branching
 Prefix the branch you are going to work on depending on what you are working on (bug fix or feature). Use the following prefixes when creating a new branch:
