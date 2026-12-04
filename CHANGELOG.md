@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.18.0] - 2026-12-04
+
+- Added the optional `klarnaStandaloneWebViewWebContentProcessDidTerminate(_:)` method to `KlarnaStandaloneWebViewDelegate`, called when the web view's content process terminates (for example under memory pressure). The web view is left blank, so reload its content to recover.
+- `KlarnaStandaloneWebView` no longer overrides the app's `scrollView.bounces` setting.
+- Updated the SDK privacy manifests: the SDK no longer declares tracking or tracking domains, and now declares its collected data types (Product Interaction and Other Diagnostic Data in `KlarnaCore`, Purchase History in `KlarnaNetworkPayment`, and Purchase History and Other Financial Info in `KlarnaNetworkMessaging`, all linked and not used for tracking).
+- When `accountId` is set in `KlarnaConfiguration`, the `Klarna-Partner-Account` header is now sent on all client API calls.
+- :warning: **Behavior change**: event params from Klarna web content in `KlarnaProductEvent` now arrive in the same form for every event: merchant events use `KlarnaEventName.merchantEvent` with parsed `name` and `data` params instead of `KlarnaEventName.klarnaMerchantEvent` with a raw `eventBody` JSON string (the deprecated `KlarnaHybridSDK.registerEventListener(withCallback:)` still receives `eventBody`), nested objects and arrays are preserved (up to 10 levels deep; deeper objects and arrays and `null` values are left out), booleans stay `Bool`, and whole numbers stay `Int64` (before, arrays were dropped and booleans and whole numbers were converted to `Double`). `KlarnaProductEvent.getParams()` is now also available in Swift to read params with nested `[String: Any]` dictionaries and `[Any]` arrays.
+- :warning: **Deprecation**: `KlarnaEventName.klarnaMerchantEvent` is deprecated and no longer delivered. Use `KlarnaEventName.merchantEvent`.
+- Improved the reliability of SDK configuration loading: values the SDK can't read are now skipped instead of causing the whole configuration to be rejected.
+- Fixed configuration override matching for SDK versions, operating system, and integrations.
+- Fixed an issue where the SDK could notify callers before its local asset storage setup had finished.
+- Internal improvements to analytics.
+
 ## [2.17.0] - 2026-11-17
 
 - Added a `redirectUrl` parameter to Sign in with Klarna (`KlarnaSignInSDK.signIn` and `KlarnaSignInButton`) so that apps such as BankID can return to your app without interrupting the sign-in.
