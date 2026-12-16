@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.19.0] - 2026-12-16
+
+- The payment category is now optional in `KlarnaPaymentView`, and its `category` property and initializers take `String?`. Load, load payment review, authorize, reauthorize and finalize work when no category is set, and the category can be changed at any time.
+- Klarna Express Checkout's `KlarnaExpressCheckoutButtonAuthorizationResponse` now includes the session's payment method categories in the new `paymentMethodCategories` property.
+- Klarna Network Messaging placements can now be styled with the new `KlarnaMessagingPlacementStyle`, passed as `style` to `KlarnaMessagingPlacementConfiguration.creditPromotionAutoSize` and `creditPromotionBadge`, in both `KlarnaMessagingPlacementView` and the SwiftUI `KlarnaMessagingPlacement`. It sets the text alignment (`KlarnaMessagingTextAlignment`), the position of the Klarna badge (`KlarnaMessagingBadgeAlignment`), the font, and the text color.
+- Internal improvements to analytics.
+
 ## [2.18.0] - 2026-12-04
 
 - Added the optional `klarnaStandaloneWebViewWebContentProcessDidTerminate(_:)` method to `KlarnaStandaloneWebViewDelegate`, called when the web view's content process terminates (for example under memory pressure). The web view is left blank, so reload its content to recover.
