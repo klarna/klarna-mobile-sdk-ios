@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.19.1] - 2026-12-16
+
+- Fixed `KlarnaPaymentView` initialize and `KlarnaExpressCheckoutButton` authorize failing when the return URL can't be used, e.g. when its scheme isn't registered in the app. The SDK now continues without a return URL and reports `InvalidReturnUrlError` as non-fatal.
+
 ## [2.19.0] - 2026-12-16
 
 - The payment category is now optional in `KlarnaPaymentView`, and its `category` property and initializers take `String?`. Load, load payment review, authorize, reauthorize and finalize work when no category is set, and the category can be changed at any time.
