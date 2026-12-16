@@ -58,78 +58,78 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KlarnaCore",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaCore/2.19.0/KlarnaCore.xcframework.zip",
-            checksum: "c435169763fa57aa3acb2a3fb87c4dadc30ba64ff885ab326de82b22529ba262"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaCore/2.19.1/KlarnaCore.xcframework.zip",
+            checksum: "264c1d315721824650256e45b1aee4e8f69a9534f62f078808060ffd15503358"
         ),
         .binaryTarget(
             name: "KlarnaCoreWebView",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaCoreWebView/2.19.0/KlarnaCoreWebView.xcframework.zip",
-            checksum: "09fe300381abd30b8e6f8c8ba4dfe4a9ab92669a85fe4573fd27c6fde69c9dfe"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaCoreWebView/2.19.1/KlarnaCoreWebView.xcframework.zip",
+            checksum: "da5c93a936b8b0a1fb9556c70ef5d6304ef04a411abfb943c068258f8297520e"
         ),
         .binaryTarget(
             name: "KlarnaMobileSDK",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaMobileSDK/2.19.0/KlarnaMobileSDK.xcframework.zip",
-            checksum: "7f96787d9f9db0216975508c7778041bb2d1b51a7c33c64b2dfaa6dbdd5278a8"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaMobileSDK/2.19.1/KlarnaMobileSDK.xcframework.zip",
+            checksum: "e50f5a565cebc8fc87857ff45a46a52fb1755a93f38d8edf9c07aa4c180f0e21"
         ),
         .binaryTarget(
             name: "KlarnaNetworkCore",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkCore/2.19.0/KlarnaNetworkCore.xcframework.zip",
-            checksum: "1ee1a115706ba31b244548d48f29add650a3411e5529fdbb256e1d2fdcb62fca"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkCore/2.19.1/KlarnaNetworkCore.xcframework.zip",
+            checksum: "0a34dbfccb915d0b5a6a7e0ae5ab3e48adc0b2564899f6a4aedf7a3928b39e39"
         ),
         .binaryTarget(
             name: "KlarnaNetworkPayment",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPayment/2.19.0/KlarnaNetworkPayment.xcframework.zip",
-            checksum: "9ffe8920bbb14aa5d4e3f026f62678594470ce062f2f56e08205ba66c151ecae"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPayment/2.19.1/KlarnaNetworkPayment.xcframework.zip",
+            checksum: "9f1425107f29ccfb8800d079a1b39a296f8bb1f8f1e32d0889aa179f5717dcbd"
         ),
         .binaryTarget(
             name: "KlarnaNetworkPaymentButton",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPaymentButton/2.19.0/KlarnaNetworkPaymentButton.xcframework.zip",
-            checksum: "96b1586dcbdb980f5a8481fa5b6584a9f90ca5439959b2317d17049b334bbcb6"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPaymentButton/2.19.1/KlarnaNetworkPaymentButton.xcframework.zip",
+            checksum: "1593916f5531232591c2f7c5bb010e0eb970e7e0007597bef6cf6fad2358aab0"
         ),
         .binaryTarget(
             name: "KlarnaNetworkPaymentButtonSwiftUI",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPaymentButtonSwiftUI/2.19.0/KlarnaNetworkPaymentButtonSwiftUI.xcframework.zip",
-            checksum: "236f66956270e2c9cd4d6912ff75a04507c7255dce6f1fe4d9ff88eeec982df6"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkPaymentButtonSwiftUI/2.19.1/KlarnaNetworkPaymentButtonSwiftUI.xcframework.zip",
+            checksum: "ef7dbaf5dd418bc1402aa12a3959adda2955483299b6e2dcccb8abffd8ddf69a"
         ),
         .binaryTarget(
             name: "KlarnaNetworkIdentity",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentity/2.19.0/KlarnaNetworkIdentity.xcframework.zip",
-            checksum: "73b80ff564a28f8bbd327690f0e3bae317095dbfeac3645c2fb0e53976b36c0c"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentity/2.19.1/KlarnaNetworkIdentity.xcframework.zip",
+            checksum: "8bcb6a122c9d1d58d6d30dcf22064689b9b12a35caf6d35a01932fb5eb29fc7b"
         ),
         .binaryTarget(
             name: "KlarnaNetworkIdentityButton",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentityButton/2.19.0/KlarnaNetworkIdentityButton.xcframework.zip",
-            checksum: "7212fd01327dc979fbc6b91bdb22d73095aa7e8d6ccc446682e8a89121c50655"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentityButton/2.19.1/KlarnaNetworkIdentityButton.xcframework.zip",
+            checksum: "6ac39773460d0c578fd66627cd3fa3c363308946eeb32941c3823d83435071f6"
         ),
         .binaryTarget(
             name: "KlarnaNetworkIdentityButtonSwiftUI",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentityButtonSwiftUI/2.19.0/KlarnaNetworkIdentityButtonSwiftUI.xcframework.zip",
-            checksum: "8588ec0337e179a8de06ab9e9cac79f353e5243a6d088fa393d8f7bc010c9f45"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkIdentityButtonSwiftUI/2.19.1/KlarnaNetworkIdentityButtonSwiftUI.xcframework.zip",
+            checksum: "7295ebcf30b30082acfed3b49fc44ee0ccfa93609cdc1871b978f34d67f4c323"
         ),
         .binaryTarget(
             name: "KlarnaNetworkMessaging",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkMessaging/2.19.0/KlarnaNetworkMessaging.xcframework.zip",
-            checksum: "971089af83d5792c16a7af8607cf6ff5a1055e68268f5d6b039f265ee4978a5c"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkMessaging/2.19.1/KlarnaNetworkMessaging.xcframework.zip",
+            checksum: "e531a685f3b68dae5ea94b9ddd49f7e1c4b6aa82960e9b923f9b586cd846fc5b"
         ),
         .binaryTarget(
             name: "KlarnaNetworkMessagingSwiftUI",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkMessagingSwiftUI/2.19.0/KlarnaNetworkMessagingSwiftUI.xcframework.zip",
-            checksum: "8ed6db634b74967531b3641552c80a6ecf372d31b5cd117d0f12e9f5e794e244"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaNetworkMessagingSwiftUI/2.19.1/KlarnaNetworkMessagingSwiftUI.xcframework.zip",
+            checksum: "6827baecc18aa94f1a334c85eb49b2b1d04e6154a3b171a1fb8b60fc2811e9f6"
         ),
         .binaryTarget(
             name: "KlarnaPayments",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaPayments/2.19.0/KlarnaPayments.xcframework.zip",
-            checksum: "b4b094f12a823ef574b98f20356ffc8d95fc67ce0b32cceb0ed32089cad66a86"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaPayments/2.19.1/KlarnaPayments.xcframework.zip",
+            checksum: "08caceae630e012bb907d2dacba78b751cf54ae017f10eff28259e7f41e99f47"
         ),
         .binaryTarget(
             name: "KlarnaWebViewHybrid",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaWebViewHybrid/2.19.0/KlarnaWebViewHybrid.xcframework.zip",
-            checksum: "2ef247b3d858e2c16e054403bd38e4f84867c5a7e05876b0fa2d9abeb4982f45"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaWebViewHybrid/2.19.1/KlarnaWebViewHybrid.xcframework.zip",
+            checksum: "3836e64f6ff7f36169f79fe979cadad10297008c605c40d8a42f959faaf23b02"
         ),
         .binaryTarget(
             name: "KlarnaWebViewStandalone",
-            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaWebViewStandalone/2.19.0/KlarnaWebViewStandalone.xcframework.zip",
-            checksum: "d22721ba14ea6cde980b2a7a5f73202fd36c7cead22423af5d7d7c8ebe30ef1a"
+            url: "https://x.klarnacdn.net/mobile-sdk/ios/frameworks/KlarnaWebViewStandalone/2.19.1/KlarnaWebViewStandalone.xcframework.zip",
+            checksum: "524b63b1a4b1b8a49a6ea23ba15dbe37cc8977ff167a733c8fc28374a2bcc83a"
         )
     ]
 )
