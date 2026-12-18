@@ -5,12 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.19.2] - 2026-12-17
+
+- Fixed apps that use a framework prebuilt against SDK 2.18.0 or earlier crashing at launch with 2.19.0 and 2.19.1. The `KlarnaPaymentView` initializers that take a non-optional `category` are available again.
+
 ## [2.19.1] - 2026-12-16
 
 - Fixed `KlarnaPaymentView` initialize and `KlarnaExpressCheckoutButton` authorize failing when the return URL can't be used, e.g. when its scheme isn't registered in the app. The SDK now continues without a return URL and reports `InvalidReturnUrlError` as non-fatal.
 
 ## [2.19.0] - 2026-12-16
 
+- :warning: **Breaking change**: frameworks prebuilt against 2.18.0 or earlier that use the `KlarnaPaymentView` initializers taking a `category` crash at launch with this version. Rebuild them against 2.19.x. The initializers are restored in 2.19.2.
 - The payment category is now optional in `KlarnaPaymentView`, and its `category` property and initializers take `String?`. Load, load payment review, authorize, reauthorize and finalize work when no category is set, and the category can be changed at any time.
 - Klarna Express Checkout's `KlarnaExpressCheckoutButtonAuthorizationResponse` now includes the session's payment method categories in the new `paymentMethodCategories` property.
 - Klarna Network Messaging placements can now be styled with the new `KlarnaMessagingPlacementStyle`, passed as `style` to `KlarnaMessagingPlacementConfiguration.creditPromotionAutoSize` and `creditPromotionBadge`, in both `KlarnaMessagingPlacementView` and the SwiftUI `KlarnaMessagingPlacement`. It sets the text alignment (`KlarnaMessagingTextAlignment`), the position of the Klarna badge (`KlarnaMessagingBadgeAlignment`), the font, and the text color.
